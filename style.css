@@ -1,0 +1,172 @@
+:root {
+    --primary: #2c3e50;
+    --primary-hover: #1a252f;
+    --success: #2ecc71;
+    --warning: #f1c40f;
+    --background: #fdf6e2; /* A softer, paper-like background */
+    --card-bg: #ffffff;
+    --text: #2c3e50;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+h1 {
+    text-align: center;
+    color: #c0392b; /* Red theme for Chinese learning */
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.view-section {
+    display: none;
+}
+
+.view-section.active {
+    display: block;
+}
+
+/* Dashboard Card */
+.list-card {
+    background: #fffaf0;
+    border: 2px solid #f3e5ab;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+.list-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.deadline-info {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 5px;
+}
+
+.countdown {
+    display: inline-block;
+    background: var(--warning);
+    color: #000;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Action Controls */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #c0392b;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #a0281c;
+}
+
+.btn-secondary {
+    background-color: #cbd5e1;
+    color: var(--text);
+    margin-top: 10px;
+}
+
+.btn-secondary:hover {
+    background-color: #94a3b8;
+}
+
+.action-btn {
+    margin-bottom: 15px;
+    font-size: 18px;
+    padding: 18px;
+}
+
+/* Practice UI Specifics */
+.progress-bar {
+    background: #e2e8f0;
+    border-radius: 10px;
+    height: 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    background: var(--success);
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.progress-text {
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.hint-display {
+    text-align: center;
+    font-size: 18px;
+    color: #e67e22;
+    font-weight: 600;
+    min-height: 27px;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.word-display {
+    text-align: center;
+    font-size: 48px; /* Larger font size for clear character strokes */
+    font-weight: bold;
+    margin: 20px 0 35px 0;
+    min-height: 72px;
+    color: #2c3e50;
+}
+
+.no-list-msg {
+    text-align: center;
+    color: #64748b;
+    padding: 40px 10px;
+    font-size: 18px;
+}
